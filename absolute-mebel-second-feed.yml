@@ -1,0 +1,1373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-06-29 00:00">
+  <shop>
+    <name>Абсолютный интерьер</name>
+    <company>Абсолютный интерьер</company>
+    <url>https://absolute-mebel.ru/</url>
+    <currencies><currency id="RUR" rate="1"/></currencies>
+    <categories>
+      <category id="1">Каталог</category>
+    </categories>
+    <offers>
+      <offer id="1" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%83%d1%85%d0%bd%d1%8f-%d0%b2%d0%b5%d1%80%d0%be%d0%bd%d0%b0/</url>
+        <price>850000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/06/photo_2026-06-19_11-16-13-300x300.jpg</picture>
+        <name>Кухня Верона</name>
+        <description>Кухня Верона. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="2" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d1%83%d0%b0%d0%bb%d0%b5%d1%82%d0%bd%d1%8b%d0%b9-%d1%81%d1%82%d0%be%d0%bb-%d1%86%d0%b5%d0%bc%d0%b5%d0%bd%d1%82-%d1%82%d0%b5%d0%bc%d0%bd%d1%8b%d0%b9-%d0%b4%d1%83%d0%b1-%d0%b2%d0%be%d1%82%d0%b0/</url>
+        <price>46000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-170-300x300.jpg</picture>
+        <name>Туалетный стол цемент, темный / дуб вотан</name>
+        <description>Туалетный стол цемент, темный / дуб вотан. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="3" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d1%83%d0%b0%d0%bb%d0%b5%d1%82%d0%bd%d1%8b%d0%b9-%d1%81%d1%82%d0%be%d0%bb-%d0%bf%d0%b0%d0%bb%d0%b5%d1%80%d0%bc%d0%be-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3-%d1%8f%d1%81%d0%b5/</url>
+        <price>9590.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-169-300x300.jpg</picture>
+        <name>Туалетный стол Палермо, белый снег / ясень шимо светлый</name>
+        <description>Туалетный стол Палермо, белый снег / ясень шимо светлый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="4" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d1%83%d0%b0%d0%bb%d0%b5%d1%82%d0%bd%d1%8b%d0%b9-%d1%81%d1%82%d0%be%d0%bb-%d0%bc%d0%b8%d0%bb%d0%b0%d0%bd-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9/</url>
+        <price>11630.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-168-300x300.jpg</picture>
+        <name>Туалетный стол Милан, белый снег / белый</name>
+        <description>Туалетный стол Милан, белый снег / белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="5" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%83%d1%85%d0%bd%d1%8f-%d0%ba%d1%80%d0%b5%d0%bc%d0%b0-yndx-r149/</url>
+        <price>38430.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-167-300x300.jpg</picture>
+        <name>Кухня Крема</name>
+        <description>Кухня Крема. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="6" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%83%d1%85%d0%bd%d1%8f-%d0%bb%d1%83%d0%b8-yndx-r148/</url>
+        <price>51240.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-166-300x300.jpg</picture>
+        <name>Кухня Луи</name>
+        <description>Кухня Луи. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="7" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-%d0%b2%d0%b1-4-%d1%83%d0%bd%d0%b8%d0%b2%d0%b5%d1%80%d1%81%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-yndx-r147/</url>
+        <price>3820.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-165-300x300.jpg</picture>
+        <name>Стеллаж ВБ 4 универсальный</name>
+        <description>Стеллаж ВБ 4 универсальный. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="8" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-2-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-yndx-r146/</url>
+        <price>3850.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-164-300x300.jpg</picture>
+        <name>Стеллаж 2, белый</name>
+        <description>Стеллаж 2, белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="9" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-%d1%8211-yndx-r145/</url>
+        <price>5920.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-163-300x300.jpg</picture>
+        <name>Стеллаж Т11</name>
+        <description>Стеллаж Т11. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="10" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%b5%d1%82%d1%81%d0%ba%d0%be%d0%b9-%d0%b3%d1%80%d0%b5%d0%b9-yndx-r144/</url>
+        <price>21790.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-162-300x300.jpg</picture>
+        <name>Комод для детской Грей</name>
+        <description>Комод для детской Грей. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="11" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-yndx-r143/</url>
+        <price>6920.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-161-300x300.jpg</picture>
+        <name>Стеллаж</name>
+        <description>Стеллаж. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="12" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-%d0%bb%d0%b5%d1%81%d0%b5%d0%bd%d0%ba%d0%b0-yndx-r142/</url>
+        <price>3470.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-160-300x300.jpg</picture>
+        <name>Стеллаж лесенка</name>
+        <description>Стеллаж лесенка. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="13" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-%d0%bb%d0%b5%d1%81%d0%b5%d0%bd%d0%ba%d0%b0-yndx-r141/</url>
+        <price>2960.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-159-300x300.jpg</picture>
+        <name>Стеллаж лесенка</name>
+        <description>Стеллаж лесенка. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="14" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%b5%d0%bb%d0%bb%d0%b0%d0%b6-%d0%bd%d0%b0-%d0%bc%d0%b5%d1%82%d0%b0%d0%bb%d0%bb%d0%be%d0%ba%d0%b0%d1%80%d0%ba%d0%b0%d1%81%d0%b5-yndx-r140/</url>
+        <price>12800.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-158-300x300.jpg</picture>
+        <name>Стеллаж на металлокаркасе</name>
+        <description>Стеллаж на металлокаркасе. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="15" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b3%d0%b0%d0%bb%d0%b8%d1%8f-yndx-r139/</url>
+        <price>45300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-157-300x300.jpg</picture>
+        <name>Кровать Галия</name>
+        <description>Кровать Галия. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="16" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b4%d0%b5%d1%82%d1%81%d0%ba%d0%b0%d1%8f-%d0%b3%d1%80%d0%b5%d0%b9-yndx-r138/</url>
+        <price>21000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-156-300x300.jpg</picture>
+        <name>Кровать детская Грей</name>
+        <description>Кровать детская Грей. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="17" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d0%bf%d0%b5%d0%bb%d0%b5%d0%bd%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-yndx-r137/</url>
+        <price>19990.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-155-300x300.jpg</picture>
+        <name>Комод пеленальный</name>
+        <description>Комод пеленальный. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="18" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-8-%d1%8f%d1%89%d0%b8%d0%ba%d0%be%d0%b2-yndx-r136/</url>
+        <price>30500.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-154-300x300.jpg</picture>
+        <name>Комод 8 ящиков</name>
+        <description>Комод 8 ящиков. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="19" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d0%b0%d0%b9%d0%b4%d0%b5%d0%bd-yndx-r135/</url>
+        <price>11670.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-153-300x300.jpg</picture>
+        <name>Комод Айден</name>
+        <description>Комод Айден. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="20" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d0%b0%d0%b9%d0%b4%d0%b5%d0%bd-yndx-r134/</url>
+        <price>11670.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-152-300x300.jpg</picture>
+        <name>Комод Айден</name>
+        <description>Комод Айден. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="21" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-3-%d1%8f%d1%89%d0%b8%d0%ba%d0%b0-yndx-r133/</url>
+        <price>5130.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-151-300x300.jpg</picture>
+        <name>Комод 3 ящика</name>
+        <description>Комод 3 ящика. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="22" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-4-%d1%8f%d1%89%d0%b8%d0%ba%d0%b0-yndx-r132/</url>
+        <price>8970.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-150-300x300.jpg</picture>
+        <name>Комод 4 ящика</name>
+        <description>Комод 4 ящика. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="23" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r131/</url>
+        <price>12300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-149-300x300.jpg</picture>
+        <name>Комод София</name>
+        <description>Комод София. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="24" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r130/</url>
+        <price>12300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-148-300x300.jpg</picture>
+        <name>Комод София</name>
+        <description>Комод София. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="25" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r129/</url>
+        <price>12300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-147-300x300.jpg</picture>
+        <name>Комод София</name>
+        <description>Комод София. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="26" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r128/</url>
+        <price>12300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-146-300x300.jpg</picture>
+        <name>Комод София</name>
+        <description>Комод София. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="27" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r127/</url>
+        <price>12300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-145-300x300.jpg</picture>
+        <name>Комод София</name>
+        <description>Комод София. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="28" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bc%d0%be%d0%b4-%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r126/</url>
+        <price>12300.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-144-300x300.jpg</picture>
+        <name>Комод София</name>
+        <description>Комод София. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="29" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d0%be%d0%bb%d0%ba%d0%b0-%d0%bd%d0%b0%d0%b2%d0%b5%d1%81%d1%82%d0%bd%d0%b0%d1%8f-%d0%b4%d1%83%d1%8d%d1%82-new-%d0%b4%d1%83%d0%b1-%d1%81%d0%be%d0%bd%d0%be%d0%bc%d0%b0-%d1%81%d0%b2%d0%b5%d1%82/</url>
+        <price>4590.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-143-300x300.jpg</picture>
+        <name>Полка навестная Дуэт new, дуб сонома светлый / белый</name>
+        <description>Полка навестная Дуэт new, дуб сонома светлый / белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="30" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d1%83%d0%bc%d0%b1%d0%b0-%d0%bf%d0%be%d0%b4-%d1%82%d0%b2-%d0%b4%d1%83%d1%8d%d1%82-new-%d0%b4%d1%83%d0%b1-%d1%81%d0%be%d0%bd%d0%be%d0%bc%d0%b0-%d1%81%d0%b2%d0%b5%d1%82%d0%bb%d1%8b%d0%b9-%d0%b1/</url>
+        <price>7000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-142-300x300.jpg</picture>
+        <name>Тумба под ТВ Дуэт new, дуб сонома светлый / белый</name>
+        <description>Тумба под ТВ Дуэт new, дуб сонома светлый / белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="31" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d0%be%d0%bb%d0%ba%d0%b0-%d0%bd%d0%b0%d0%b2%d0%b5%d1%81%d0%bd%d0%b0%d1%8f-%d0%bd%d0%b5%d0%bd%d1%81%d0%b8-%d0%bb%d1%8e%d0%ba%d1%81-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3/</url>
+        <price>4186.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-141-300x300.jpg</picture>
+        <name>Полка навесная Ненси люкс, белый снег , дуб венге</name>
+        <description>Полка навесная Ненси люкс, белый снег , дуб венге. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="32" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d1%83%d0%bc%d0%b1%d0%b0-%d0%bf%d0%be%d0%b4-%d1%82%d0%b2-%d0%bd%d0%b5%d0%bd%d1%81%d0%b8-%d0%bb%d1%8e%d0%ba%d1%81-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3-%d0%b4%d1%83%d0%b1/</url>
+        <price>26696.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-140-300x300.jpg</picture>
+        <name>Тумба под ТВ Ненси люкс, белый снег / дуб венге</name>
+        <description>Тумба под ТВ Ненси люкс, белый снег / дуб венге. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="33" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d0%b5%d0%bd%d0%b0%d0%bb-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b5%d0%bb%d1%8c%d1%8f-%d0%b4%d1%83%d1%8d%d1%82-new-%d0%b4%d0%b2%d0%b0-%d1%8f%d1%89%d0%b8%d0%ba%d0%b0-%d0%b4%d1%83%d0%b1-%d1%81%d0%be%d0%bd/</url>
+        <price>8930.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-139-300x300.jpg</picture>
+        <name>Пенал для белья Дуэт new, два ящика дуб сонома светлый / белый</name>
+        <description>Пенал для белья Дуэт new, два ящика дуб сонома светлый / белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="34" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d0%b4%d1%83%d1%8d%d1%82-new-%d0%b4%d0%b2%d0%b5-%d1%81%d1%82%d0%b2%d0%be%d1%80%d0%ba%d0%b8-%d0%b4%d0%b2%d0%b0-%d1%8f%d1%89%d0%b8%d0%ba%d0%b0-%d0%b4%d1%83%d0%b1-%d1%81%d0%be/</url>
+        <price>9610.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-138-300x300.jpg</picture>
+        <name>Шкаф Дуэт new, две створки, два ящика дуб сонома светлый / белый</name>
+        <description>Шкаф Дуэт new, две створки, два ящика дуб сонома светлый / белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="35" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d0%b4%d0%bb%d1%8f-%d0%b4%d0%b5%d1%82%d1%81%d0%ba%d0%be%d0%b9-%d0%b3%d1%80%d0%b5%d0%b9-yndx-r119/</url>
+        <price>30630.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-137-300x300.jpg</picture>
+        <name>Шкаф для детской грей</name>
+        <description>Шкаф для детской грей. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="36" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d1%83%d0%bd%d0%b8%d0%b2%d0%b5%d1%80%d1%81%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d1%83%d1%8d%d1%82-%d0%bb%d1%8e%d0%ba%d1%81-%d0%b4%d1%83%d0%b1-%d0%b2%d0%b5%d0%bd%d0%b3/</url>
+        <price>13880.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-136-300x300.jpg</picture>
+        <name>Шкаф универсальный Дуэт люкс, дуб венге / дуб молочный</name>
+        <description>Шкаф универсальный Дуэт люкс, дуб венге / дуб молочный. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="37" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d0%ba%d1%83%d0%bf%d0%b5-yndx-r117/</url>
+        <price>89990.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-135-300x300.jpg</picture>
+        <name>Шкаф — купе</name>
+        <description>Шкаф — купе. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="38" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d0%b5%d0%bd%d0%b0%d0%bb-%d0%bd%d0%b5%d0%bd%d1%81%d0%b8-%d0%bb%d1%8e%d0%ba%d1%81-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3-%d0%b4%d1%83%d0%b1-%d0%b2%d0%b5%d0%bd%d0%b3%d0%b5-yndx/</url>
+        <price>12286.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-134-300x300.jpg</picture>
+        <name>Пенал Ненси люкс, белый снег/ дуб венге</name>
+        <description>Пенал Ненси люкс, белый снег/ дуб венге. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="39" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d1%83%d0%b3%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%bd%d0%b5%d0%bd%d1%81%d0%b8-%d0%bb%d1%8e%d0%ba%d1%81-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3-%d0%b4%d1%83%d0%b1/</url>
+        <price>19900.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-133-300x300.jpg</picture>
+        <name>Шкаф Угловой Ненси люкс, белый снег/ дуб венге</name>
+        <description>Шкаф Угловой Ненси люкс, белый снег/ дуб венге. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="40" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d0%ba%d0%be%d0%bc%d0%b1%d0%b8%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81-%d0%b7%d0%b5%d1%80%d0%ba%d0%b0%d0%bb%d0%be%d0%bc-%d0%b4%d1%83%d1%8d%d1%82/</url>
+        <price>21224.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-132-300x300.jpg</picture>
+        <name>Шкаф комбинированный с зеркалом Дуэт люкс, бодега светлая</name>
+        <description>Шкаф комбинированный с зеркалом Дуэт люкс, бодега светлая. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="41" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d0%b4%d0%b2%d0%b5-%d1%81%d1%82%d0%b2%d0%be%d1%80%d0%ba%d0%b8-%d0%bc%d0%b8%d0%bb%d0%b0%d0%bd-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d1%81%d0%bd%d0%b5%d0%b3-%d0%b1%d0%b5%d0%bb%d1%8b/</url>
+        <price>24500.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-131-300x300.jpg</picture>
+        <name>Шкаф две створки Милан, белый снег/ белый</name>
+        <description>Шкаф две створки Милан, белый снег/ белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="42" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d0%b4%d0%b2%d0%b5-%d1%81%d1%82%d0%b2%d0%be%d1%80%d0%ba%d0%b8-%d0%bc%d0%be%d0%bd%d0%b0%d0%ba%d0%be-%d1%81%d0%b0%d0%bd%d0%b4%d0%b0%d0%bb-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9/</url>
+        <price>23960.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-130-300x300.jpg</picture>
+        <name>Шкаф две створки Монако, Сандал белый / ясень</name>
+        <description>Шкаф две створки Монако, Сандал белый / ясень. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="43" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d1%80%d0%b0%d1%81%d0%bf%d0%b0%d1%88%d0%bd%d0%be%d0%b9-%d0%b3%d1%80%d0%b0%d1%84-%d0%b4%d1%83%d0%b1-%d1%81%d0%be%d0%bd%d0%be%d0%bc%d0%b0-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-yndx/</url>
+        <price>53820.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-129-300x300.jpg</picture>
+        <name>Шкаф распашной Граф, Дуб сонома / белый</name>
+        <description>Шкаф распашной Граф, Дуб сонома / белый. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="44" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%88%d0%ba%d0%b0%d1%84-%d1%80%d0%b0%d1%81%d0%bf%d0%b0%d1%88%d0%bd%d0%be%d0%b9-%d0%b3%d1%80%d0%b0%d1%84-yndx-r110/</url>
+        <price>49340.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-128-300x300.jpg</picture>
+        <name>Шкаф распашной Граф</name>
+        <description>Шкаф распашной Граф. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="45" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-stephen-boska-17-%d0%be%d0%bf%d0%be%d1%80%d0%b0-%d0%b1%d1%83%d0%ba-yndx-r109/</url>
+        <price>14090.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-127-300x300.jpg</picture>
+        <name>Стул Stephen, boska 17 / опора бук</name>
+        <description>Стул Stephen, boska 17 / опора бук. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="46" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-%d1%82%d0%b5%d0%ba%d1%81-%d0%b3%d0%be%d0%bb%d1%83%d0%b1%d0%be%d0%b9-%d0%ba%d0%b0%d1%80%d0%ba%d0%b0%d1%81-%d1%85%d1%80%d0%be%d0%bc-yndx-r108/</url>
+        <price>5890.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-126-300x300.jpg</picture>
+        <name>Стул Текс, голубой / каркас хром</name>
+        <description>Стул Текс, голубой / каркас хром. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="47" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-%d1%82%d0%b5%d0%ba%d1%81-%d0%bb%d0%b0%d1%82%d1%82%d0%b5-%d0%ba%d0%b0%d1%80%d0%ba%d0%b0%d1%81-%d1%85%d1%80%d0%be%d0%bc-yndx-r107/</url>
+        <price>5890.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-125-300x300.jpg</picture>
+        <name>Стул Текс, латте / каркас хром</name>
+        <description>Стул Текс, латте / каркас хром. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="48" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-%d0%bf%d0%be%d0%b2%d0%be%d1%80%d0%be%d1%82%d0%bd%d1%8b%d0%b9-246-z34-%d0%bf%d1%83%d0%b4%d1%80%d0%b0-%d0%be%d0%bf%d0%be%d1%80%d1%8b-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b5-yndx-r106/</url>
+        <price>14400.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-124-300x300.jpg</picture>
+        <name>Стул поворотный 246 Z34 пудра / опоры белые</name>
+        <description>Стул поворотный 246 Z34 пудра / опоры белые. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="49" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-mark-teffi-10-%d0%be%d0%bf%d0%be%d1%80%d0%b0-%d0%b1%d1%83%d0%ba-yndx-r105/</url>
+        <price>13630.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-123-300x300.jpg</picture>
+        <name>Стул Mark, teffi 10/ опора бук</name>
+        <description>Стул Mark, teffi 10/ опора бук. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="50" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-robert-lagos-190-%d0%be%d0%bf%d0%be%d1%80%d0%b0-%d0%b1%d1%83%d0%ba-%d0%ba%d0%be%d0%bd%d1%83%d1%81%d0%bd%d1%8b%d0%b9-%d0%b2%d0%b5%d0%bd%d0%b3%d0%b5-yndx-r104/</url>
+        <price>14560.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-122-300x300.jpg</picture>
+        <name>Стул Robert, lagos 190/ опора бук конусный венге</name>
+        <description>Стул Robert, lagos 190/ опора бук конусный венге. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="51" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d0%b0%d0%b1%d1%83%d1%80%d0%b5%d1%82-%d1%81%d0%b5%d1%80%d1%8b%d0%b9-%d0%bd%d0%be%d0%b6%d0%ba%d0%b8-%d1%87%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-yndx-r103/</url>
+        <price>3090.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-121-300x300.jpg</picture>
+        <name>Табурет серый/ ножки черные</name>
+        <description>Табурет серый/ ножки черные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="52" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d0%b0%d0%b1%d1%83%d1%80%d0%b5%d1%82-%d0%bc05-%d1%88%d0%be%d0%ba%d0%be%d0%bb%d0%b0%d0%b4-%d0%bd%d0%be%d0%b6%d0%ba%d0%b8-%d1%87%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-yndx-r102/</url>
+        <price>3090.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-120-300x300.jpg</picture>
+        <name>Табурет М05, шоколад / ножки черные</name>
+        <description>Табурет М05, шоколад / ножки черные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="53" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%82%d0%b0%d0%b1%d1%83%d1%80%d0%b5%d1%82-%d0%bc13-%d1%81%d0%b2%d0%b5%d1%82%d0%bb%d0%be-%d1%81%d0%b5%d1%80%d1%8b%d0%b9-%d0%bd%d0%be%d0%b6%d0%ba%d0%b8-%d1%87%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-yndx-r1/</url>
+        <price>3090.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-119-300x300.jpg</picture>
+        <name>Табурет М13, светло — серый / ножки черные</name>
+        <description>Табурет М13, светло — серый / ножки черные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="54" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-205-%d1%81%d0%b5%d1%80%d1%8b%d0%b9-%d0%bd%d0%be%d0%b6%d0%ba%d0%b8-%d1%87%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-yndx-r100/</url>
+        <price>7580.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-118-300x300.jpg</picture>
+        <name>Стул 205, серый/ ножки черные</name>
+        <description>Стул 205, серый/ ножки черные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="55" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-%d0%b4%d0%b8%d0%ba%d0%bb%d0%b0%d0%b9%d0%bd-%d0%b3%d0%b0%d0%bb%d1%81-%d0%bc-%d1%81%d0%b5%d1%80%d1%8b%d0%b9-%d0%bd%d0%be%d0%b6%d0%ba%d0%b8-%d1%87%d1%91%d1%80%d0%bd%d1%8b%d0%b5/</url>
+        <price>6020.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-117-300x300.jpg</picture>
+        <name>Стул диклайн Галс М, серый/ ножки чёрные</name>
+        <description>Стул диклайн Галс М, серый/ ножки чёрные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="56" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-sky7105-%d0%b1%d0%b8%d1%80%d1%8e%d0%b7%d0%be%d0%b2%d1%8b%d0%b9-%d0%b2%d0%b5%d0%bb%d1%8c%d0%b2%d0%b5%d1%82-%d0%be%d0%bf%d0%be%d1%80%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d0%b0/</url>
+        <price>7960.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-116-300x300.jpg</picture>
+        <name>Стул SKY7105, бирюзовый вельвет / опора черная</name>
+        <description>Стул SKY7105, бирюзовый вельвет / опора черная. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="57" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-234-%d0%bf%d0%be%d0%b2%d0%be%d1%80%d0%be%d1%82%d0%bd%d1%8b%d0%b9-%d0%bc02-%d0%b1%d0%b5%d0%b6%d0%b5%d0%b2%d1%8b%d0%b9-%d0%be%d0%bf%d0%be%d1%80%d1%8b-%d0%b1%d0%b5%d0%bb%d1%8b/</url>
+        <price>14840.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-115-300x300.jpg</picture>
+        <name>Стул 234 поворотный, м02 бежевый / опоры белые</name>
+        <description>Стул 234 поворотный, м02 бежевый / опоры белые. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="58" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-%d1%81%d1%82%d0%bc243-%d0%bf%d0%be%d0%b2%d0%be%d1%80%d0%be%d1%82%d0%bd%d1%8b%d0%b9-%d0%b203-%d0%b1%d0%b5%d0%b6%d0%b5%d0%b2%d1%8b%d0%b9-%d0%be%d0%bf%d0%be%d1%80%d1%8b-%d0%b1/</url>
+        <price>13210.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-114-300x300.jpg</picture>
+        <name>Стул СТМ243 поворотный, В03 бежевый / Опоры белые</name>
+        <description>Стул СТМ243 поворотный, В03 бежевый / Опоры белые. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="59" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d1%81%d1%82%d0%bc6-1200-%d0%b4%d1%83%d0%b1-%d0%b3%d0%b0%d0%bb%d0%b8%d1%84%d0%b0%d0%ba%d1%81-%d1%82%d0%b0%d0%b1%d0%b0%d0%ba-%d0%be%d0%bf%d0%be%d1%80%d0%b0-%d1%87%d0%b5%d1%80/</url>
+        <price>37510.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-113-300x300.jpg</picture>
+        <name>Стол СТМ6, 1200/дуб галифакс/табак/опора черная 1200</name>
+        <description>Стол СТМ6, 1200/дуб галифакс/табак/опора черная 1200. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="60" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d1%83%d0%bb-%d1%81%d1%82%d0%bc305-b05-%d0%bb%d0%b0%d1%82%d1%82%d0%b5-%d0%ba%d0%b0%d0%bd%d1%82-%d0%be%d0%bf%d0%be%d1%80%d1%8b-%d1%87%d0%b5%d1%80%d0%bd%d1%8b%d0%b5-yndx-r94/</url>
+        <price>13190.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-112-300x300.jpg</picture>
+        <name>Стул СТМ305, B05 латте кант/опоры черные</name>
+        <description>Стул СТМ305, B05 латте кант/опоры черные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="61" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-lk90-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d0%bc%d0%b0%d1%82%d0%be%d0%b2%d1%8b%d0%b9-%d0%bf%d0%be%d0%b4%d1%81%d1%82%d0%be%d0%bb/</url>
+        <price>43560.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-111-300x300.jpg</picture>
+        <name>Стол LK90 Керамика, белый матовый/подстолье белое, опоры белые</name>
+        <description>Стол LK90 Керамика, белый матовый/подстолье белое, опоры белые. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="62" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-rdb100x-%d1%85%d1%80%d0%be%d0%bc%d0%b8%d0%ba%d1%81-%d0%b1%d1%80%d0%be%d0%bd%d0%b7%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d1%8b/</url>
+        <price>30820.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-110-300x300.jpg</picture>
+        <name>Стол обеденный RDB100X, хромикс/бронза/ черный/опора черная</name>
+        <description>Стол обеденный RDB100X, хромикс/бронза/ черный/опора черная. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="63" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-yndx-r91/</url>
+        <price>7180.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-109-300x300.jpg</picture>
+        <name>Стол обеденный</name>
+        <description>Стол обеденный. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="64" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-xl-160-%d1%85%d1%80%d0%be%d0%bc%d0%b8%d0%ba%d1%81-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b9-%d0%be%d0%bf%d0%be%d1%80%d0%b0-%d1%87%d0%b5%d1%80%d0%bd%d0%b0%d1%8f-yndx-r90/</url>
+        <price>41260.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-108-300x300.jpg</picture>
+        <name>Стол XL 160/Хромикс белый/опора черная</name>
+        <description>Стол XL 160/Хромикс белый/опора черная. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="65" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-sfc120-%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be-%d0%be%d0%bf%d1%82%d0%b8%d0%b2%d0%b0%d0%b9%d1%82-%d0%b1%d0%b5%d0%bb%d1%8b/</url>
+        <price>56270.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-107-300x300.jpg</picture>
+        <name>Стол обеденный SFC120, стекло оптивайт/белый мрамор/опоры черные</name>
+        <description>Стол обеденный SFC120, стекло оптивайт/белый мрамор/опоры черные. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="66" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba-yndx-r88/</url>
+        <price>29470.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-106-300x300.jpg</picture>
+        <name>Стол обеденный Классик</name>
+        <description>Стол обеденный Классик. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="67" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%82%d0%b0%d0%bc%d0%b0%d0%b4%d0%b0-%d0%b1%d0%b5%d1%80%d1%91%d0%b7%d0%b0-%d1%81%d0%b0%d0%bd%d0%b4%d0%b0%d0%bb-yndx-r87/</url>
+        <price>40480.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-105-300x300.jpg</picture>
+        <name>Стол обеденный Тамада берёза/сандал</name>
+        <description>Стол обеденный Тамада берёза/сандал. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="68" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d0%bc%d0%b0%d1%80%d0%ba%d1%83%d1%81-%d1%80%d0%b0%d0%b7%d0%b4%d0%b2%d0%b8%d0%b6%d0%bd%d0%be%d0%b9-yndx-r86/</url>
+        <price>31180.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-104-300x300.jpg</picture>
+        <name>Стол обеденный Маркус раздвижной</name>
+        <description>Стол обеденный Маркус раздвижной. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="69" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-yndx-r85/</url>
+        <price>10250.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-103-300x300.jpg</picture>
+        <name>Стол обеденный</name>
+        <description>Стол обеденный. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="70" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d0%bc%d0%b0%d1%80%d1%82%d0%b8%d0%bdbali-04-yndx-r84/</url>
+        <price>163370.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-102-300x300.jpg</picture>
+        <name>ДУ Мартин,bali 04</name>
+        <description>ДУ Мартин,bali 04. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="71" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d0%b0%d0%b9%d1%81%d0%b1%d0%b5%d1%80%d0%b3-%d0%bc%d0%b8%d0%bd%d0%b8-pl-yndx-r83/</url>
+        <price>10250.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-101-300x300.jpg</picture>
+        <name>Стол обеденный Айсберг мини pl</name>
+        <description>Стол обеденный Айсберг мини pl. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="72" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d1%82%d0%be%d0%bb-%d0%be%d0%b1%d0%b5%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d0%b0%d0%b9%d1%81%d0%b1%d0%b5%d1%80%d0%b3-%d0%bc%d0%b8%d0%bd%d0%b8-pl-yndx-r82/</url>
+        <price>25370.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-100-300x300.jpg</picture>
+        <name>Стол обеденный Айсберг мини pl</name>
+        <description>Стол обеденный Айсберг мини pl. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="73" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d1%84%d0%b8%d0%bd%d0%ba%d0%b0-%d1%81-%d0%bf%d0%be%d0%b4%d0%bb%d0%be%d0%ba%d0%be%d1%82%d0%bd%d0%b8%d0%ba%d0%b0%d0%bc%d0%b8-%d0%b3%d0%be%d0%bb%d1%83%d0%b1%d0%be%d0%b9-yndx-r81/</url>
+        <price>50200.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-99-300x300.jpg</picture>
+        <name>БД Финка с подлокотниками, голубой</name>
+        <description>БД Финка с подлокотниками, голубой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="74" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%b1%d1%80%d0%b8%d1%81%d1%82%d0%be%d0%bb%d1%8c-%d0%bb%d0%b5%d0%b2%d0%b8%d1%81-3-%d0%bd%d0%b0%d0%ba%d0%bb%d0%b0%d0%b4%d0%ba%d0%b8-%d0%b2%d0%b5%d0%bd%d0%b3%d0%b5-160-yndx-r80/</url>
+        <price>87470.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-98-300x300.jpg</picture>
+        <name>БД Бристоль, левис 3/накладки венге/160</name>
+        <description>БД Бристоль, левис 3/накладки венге/160. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="75" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%b1%d1%80%d0%b8%d1%81%d1%82%d0%be%d0%bb%d1%8c-%d0%bb%d0%b5%d0%b2%d0%b8%d1%81-6-%d0%bd%d0%b0%d0%ba%d0%bb%d0%b0%d0%b4%d0%ba%d0%b8-%d0%b2%d0%b5%d0%bd%d0%b3%d0%b5-180-yndx-r79/</url>
+        <price>93990.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-97-300x300.jpg</picture>
+        <name>БД Бристоль, левис 6/накладки венге/180</name>
+        <description>БД Бристоль, левис 6/накладки венге/180. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="76" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%bb%d0%b0%d0%bd%d0%b3%d0%b5%d0%bf%d0%b0%d1%81-%d1%83%d0%bb%d1%8c%d1%82%d1%80%d0%b0-%d0%b3%d1%80%d0%b5%d0%b9-yndx-r78/</url>
+        <price>50910.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-96-300x300.jpg</picture>
+        <name>БД Лангепас, ультра грей</name>
+        <description>БД Лангепас, ультра грей. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="77" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%b4%d1%83%d0%b1%d0%b0%d0%b9-%d0%bc-%d0%bc%d0%b0%d0%bd%d0%b8%d0%bb%d0%b0-3-160-yndx-r77/</url>
+        <price>54230.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-95-300x300.jpg</picture>
+        <name>БД Дубай М, манила 3/160</name>
+        <description>БД Дубай М, манила 3/160. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="78" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%bf%d0%b0%d0%bb%d0%b5%d1%80%d0%bc%d0%be-luma-05-%d0%b6%d0%b0%d0%bb%d0%ba%d0%b8%d0%bd-9000-yndx-r76/</url>
+        <price>81340.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-94.jpg</picture>
+        <name>БД Палермо, luma 05/жалкин 9000</name>
+        <description>БД Палермо, luma 05/жалкин 9000. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="79" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d0%b1%d0%be%d1%80%d0%bd%d0%b5%d0%be-%d0%bb%d1%8e%d0%ba%d1%81-vita-14-60-yndx-r75/</url>
+        <price>141450.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-93-300x300.jpg</picture>
+        <name>ДУ Борнео Люкс, vita 14/60</name>
+        <description>ДУ Борнео Люкс, vita 14/60. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="80" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d0%b4%d0%b8%d0%bf%d0%bb%d0%be%d0%bc%d0%b0%d1%82-milano-3-6-yndx-r74/</url>
+        <price>151450.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-92-300x300.jpg</picture>
+        <name>ДУ Дипломат, milano 3/6</name>
+        <description>ДУ Дипломат, milano 3/6. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="81" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b5%d0%b2%d1%80%d0%be%d1%81%d0%be%d1%84%d0%b0-%d0%b4%d1%83%d1%8d%d1%82-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-23-yndx-r73/</url>
+        <price>52700.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-91-300x300.jpg</picture>
+        <name>Еврософа Дуэт стандарт 23</name>
+        <description>Еврософа Дуэт стандарт 23. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="82" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d1%84%d0%b8%d1%82-luma-14-yndx-r72/</url>
+        <price>98690.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-90-300x300.jpg</picture>
+        <name>ДУ Фит, luma 14</name>
+        <description>ДУ Фит, luma 14. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="83" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d0%bc%d0%b0%d0%b3%d0%bd%d0%b8%d1%82-%d1%82%d0%b5%d0%b4%d0%b4%d0%b8-9-731-yndx-r71/</url>
+        <price>177590.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-89-300x300.jpg</picture>
+        <name>ДУ Магнат, тедди 9/731</name>
+        <description>ДУ Магнат, тедди 9/731. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="84" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d0%bb%d0%b0%d0%b9%d1%82-marselle-03-yndx-r70/</url>
+        <price>113010.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-88-300x300.jpg</picture>
+        <name>ДУ Лайт, marselle 03</name>
+        <description>ДУ Лайт, marselle 03. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="85" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83-%d0%ba%d0%be%d0%bd%d1%81%d1%83%d0%bb-%d0%bc%d0%b8%d0%bd%d0%b8-bali-25-yndx-r69/</url>
+        <price>116592.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-87-300x300.jpg</picture>
+        <name>ДУ Консул мини, bali 25</name>
+        <description>ДУ Консул мини, bali 25. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="86" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bc%d0%b4-%d0%b1%d1%8d%d0%b1%d0%b8%d0%ba-%d0%bd%d0%be%d1%82%d0%b5-%d1%8d%d1%84%d1%84%d0%b5%d0%ba%d1%82-6-luma-1-yndx-r68/</url>
+        <price>32290.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-86-300x300.jpg</picture>
+        <name>МД Бэбик ноте, эффект 6/luma 1</name>
+        <description>МД Бэбик ноте, эффект 6/luma 1. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="87" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bc%d0%b4-%d0%b4%d1%83%d0%b3%d0%bb%d0%b0%d1%81-%d1%83%d0%bb%d1%8c%d1%82%d1%80%d0%b0-%d0%b0%d0%bd%d0%b3%d0%be%d1%80%d0%b0-yndx-r67/</url>
+        <price>58650.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-85-300x300.jpg</picture>
+        <name>МД Дуглас, ультра Ангора</name>
+        <description>МД Дуглас, ультра Ангора. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="88" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b5%d0%b2%d1%80%d0%be%d1%81%d0%be%d1%84%d0%b0-%d0%b4%d1%83%d1%8d%d1%82-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-4-%d0%ba%d0%b0%d0%bf%d1%83%d1%87%d0%b8%d0%bd%d0%be-yndx-r66/</url>
+        <price>35880.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-84-300x300.jpg</picture>
+        <name>Еврософа Дуэт стандарт 4, капучино</name>
+        <description>Еврософа Дуэт стандарт 4, капучино. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="89" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%80-%d0%ba%d1%80-%d0%bf%d0%b0%d0%bb%d0%bb%d0%b0%d0%b4%d0%b0-yndx-r65/</url>
+        <price>33600.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-83-300x300.jpg</picture>
+        <name>КР/КР Паллада</name>
+        <description>КР/КР Паллада. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="90" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d1%80-%d0%ba%d1%80-%d0%bf%d0%b0%d0%bb%d0%bb%d0%b0%d0%b4%d0%b0-yndx-r64/</url>
+        <price>39020.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-82-300x300.jpg</picture>
+        <name>КР/КР Паллада</name>
+        <description>КР/КР Паллада. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="91" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%b1%d0%be%d0%bd%d0%bd-2%d0%bc-%d0%ba%d0%b8%d0%be%d1%82%d0%be-%d1%88%d0%be%d0%ba%d0%be%d0%bb%d0%b0%d1%82-yndx-r63/</url>
+        <price>116170.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-81-300x300.jpg</picture>
+        <name>БД Бонн 2М, киото шоколат</name>
+        <description>БД Бонн 2М, киото шоколат. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="92" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b4-%d0%bc%d0%b8%d1%87%d0%b8%d0%b3%d0%b0%d0%bd-%d0%bd%d0%b5%d0%b2%d0%b0%d0%b4%d0%b0-3-yndx-r62/</url>
+        <price>75140.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-80-300x300.jpg</picture>
+        <name>БД Мичиган, невада 3</name>
+        <description>БД Мичиган, невада 3. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="93" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%be%d1%81%d0%ba%d0%b0%d1%80-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-yndx-r60/</url>
+        <price>137394.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-78-300x300.jpg</picture>
+        <name>Оскар диван-кровать с оттоманкой</name>
+        <description>Оскар диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="94" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%be%d1%81%d0%ba%d0%b0%d1%80-%d0%bc%d0%b8%d0%bd%d0%b8-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-yn/</url>
+        <price>128673.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-77-300x300.jpg</picture>
+        <name>Оскар мини диван-кровать с оттоманкой</name>
+        <description>Оскар мини диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="95" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%be%d1%81%d0%ba%d0%b0%d1%80-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d1%8f%d0%bc%d0%be%d0%b9-yndx-r58/</url>
+        <price>93483.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-76-300x300.jpg</picture>
+        <name>Оскар диван-кровать прямой</name>
+        <description>Оскар диван-кровать прямой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="96" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%be%d1%81%d0%ba%d0%b0%d1%80-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%b4%d0%b2%d1%83%d0%bc%d1%8f-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%b0/</url>
+        <price>183447.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-75-300x300.jpg</picture>
+        <name>Оскар диван-кровать с двумя оттоманками</name>
+        <description>Оскар диван-кровать с двумя оттоманками. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="97" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bc%d0%b0%d0%b3%d0%bd%d0%b0%d1%82-2-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r56/</url>
+        <price>87669.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-74-300x300.jpg</picture>
+        <name>Магнат 2 диван-кровать</name>
+        <description>Магнат 2 диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="98" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bd%d1%81%d1%83%d0%bb-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r55/</url>
+        <price>88893.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-73-300x300.jpg</picture>
+        <name>«КОНСУЛ» диван-кровать</name>
+        <description>«КОНСУЛ» диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="99" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bd%d1%81%d1%83%d0%bb-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-yndx-r54/</url>
+        <price>128061.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-72-300x300.jpg</picture>
+        <name>«КОНСУЛ» диван-кровать с оттоманкой</name>
+        <description>«КОНСУЛ» диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="100" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bd%d1%81%d1%83%d0%bb-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%b4%d0%b2%d1%83%d0%bc%d1%8f-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0/</url>
+        <price>170442.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-71-300x300.jpg</picture>
+        <name>«КОНСУЛ» диван-кровать с двумя оттоманками</name>
+        <description>«КОНСУЛ» диван-кровать с двумя оттоманками. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="101" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%be%d0%bd%d1%81%d1%83%d0%bb-%d0%bc%d0%b8%d0%bd%d0%b8-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%b4%d0%b2%d1%83%d0%bc%d1%8f-%d0%be%d1%82/</url>
+        <price>154071.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-70-300x300.jpg</picture>
+        <name>«КОНСУЛ МИНИ» диван-кровать с двумя оттоманками</name>
+        <description>«КОНСУЛ МИНИ» диван-кровать с двумя оттоманками. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="102" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%bf%d0%bb%d0%be%d0%bc%d0%b0%d1%82-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r51/</url>
+        <price>78489.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-69-300x300.jpg</picture>
+        <name>«ДИПЛОМАТ» диван-кровать</name>
+        <description>«ДИПЛОМАТ» диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="103" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%bf%d0%bb%d0%be%d0%bc%d0%b0%d1%82-%d0%bc%d0%b8%d0%bd%d0%b8-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc/</url>
+        <price>110007.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-68-300x300.jpg</picture>
+        <name>«ДИПЛОМАТ МИНИ» диван-кровать с оттоманкой</name>
+        <description>«ДИПЛОМАТ МИНИ» диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="104" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%bf%d0%bb%d0%be%d0%bc%d0%b0%d1%82-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%b4%d0%b2%d1%83%d0%bc%d1%8f-%d0%be%d1%82%d1%82%d0%be/</url>
+        <price>162792.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-67-300x300.jpg</picture>
+        <name>«ДИПЛОМАТ» диван-кровать с двумя оттоманками</name>
+        <description>«ДИПЛОМАТ» диван-кровать с двумя оттоманками. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="105" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%8d%d1%81%d1%82%d0%b0-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r48/</url>
+        <price>80478.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-66-300x300.jpg</picture>
+        <name>«ЭСТА» диван-кровать</name>
+        <description>«ЭСТА» диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="106" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%8d%d1%81%d1%82%d0%b0-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-yndx-r47/</url>
+        <price>123777.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-65-300x300.jpg</picture>
+        <name>«ЭСТА» диван-кровать с оттоманкой</name>
+        <description>«ЭСТА» диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="107" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%8d%d1%81%d1%82%d0%b0-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%b4%d0%b2%d1%83%d0%bc%d1%8f-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba/</url>
+        <price>169218.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-64-300x300.jpg</picture>
+        <name>«ЭСТА» диван-кровать с двумя оттоманками</name>
+        <description>«ЭСТА» диван-кровать с двумя оттоманками. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="108" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%8d%d1%81%d1%82%d0%b0-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-2/</url>
+        <price>185742.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-63-300x300.jpg</picture>
+        <name>«ЭСТА» модульный диван-кровать (диван, оттоманка, угловой модуль, кресельный модуль)</name>
+        <description>«ЭСТА» модульный диван-кровать (диван, оттоманка, угловой модуль, кресельный модуль). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="109" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%8d%d1%81%d1%82%d0%b0-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd/</url>
+        <price>204714.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-62-300x300.jpg</picture>
+        <name>«ЭСТА» модульный диван-кровать (диван, оттоманка, угловой модуль, диванный модуль)</name>
+        <description>«ЭСТА» модульный диван-кровать (диван, оттоманка, угловой модуль, диванный модуль). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="110" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r43/</url>
+        <price>95166.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-61-300x300.jpg</picture>
+        <name>«ПРЕМЬЕР» диван-кровать</name>
+        <description>«ПРЕМЬЕР» диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="111" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-ynd/</url>
+        <price>141678.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-60-300x300.jpg</picture>
+        <name>«ПРЕМЬЕР» диван-кровать с оттоманкой</name>
+        <description>«ПРЕМЬЕР» диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="112" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d1%83%d0%b3%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r41/</url>
+        <price>184824.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-59-300x300.jpg</picture>
+        <name>«ПРЕМЬЕР» угловой диван-кровать</name>
+        <description>«ПРЕМЬЕР» угловой диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="113" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d1%83%d0%b3%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r40/</url>
+        <price>165699.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-58-300x300.jpg</picture>
+        <name>Премьер угловой диван-кровать</name>
+        <description>Премьер угловой диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="114" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%be%d1%80%d0%bd%d0%b5%d0%be-%d0%bb%d1%8e%d0%ba%d1%81-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be/</url>
+        <price>143514.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-57-300x300.jpg</picture>
+        <name>Борнео люкс диван-кровать с оттоманкой и кресельным модулем</name>
+        <description>Борнео люкс диван-кровать с оттоманкой и кресельным модулем. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="115" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%be%d1%80%d0%bd%d0%b5%d0%be-%d1%8d%d0%ba%d1%81%d1%82%d1%80%d0%b0-yndx-r38/</url>
+        <price>131121.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-56-300x300.jpg</picture>
+        <name>Борнео экстра</name>
+        <description>Борнео экстра. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="116" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bb%d0%b0%d0%b9%d1%82-%d0%bc%d0%be%d0%b4%d1%83%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r37/</url>
+        <price>86139.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-55-300x300.jpg</picture>
+        <name>«ЛАЙТ» модульный диван-кровать</name>
+        <description>«ЛАЙТ» модульный диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="117" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d0%b0%d0%bb%d0%b5%d1%80%d0%bc%d0%be-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-ynd/</url>
+        <price>94860.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-54-300x300.jpg</picture>
+        <name>«ПАЛЕРМО» диван-кровать с оттоманкой</name>
+        <description>«ПАЛЕРМО» диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="118" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bd%d0%be%d1%82%d0%b5-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81%d0%be%d1%84%d0%b0-yndx-r35/</url>
+        <price>52479.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-53-300x300.jpg</picture>
+        <name>«НОТЕ» диван-кровать софа</name>
+        <description>«НОТЕ» диван-кровать софа. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="119" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d0%bc%d1%8c%d0%b5%d1%80-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-yndx-r34/</url>
+        <price>44217.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-52-300x300.jpg</picture>
+        <name>«ПРЕМЬЕР» кресло</name>
+        <description>«ПРЕМЬЕР» кресло. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="120" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bc%d0%b0%d0%b3%d0%bd%d0%b0%d1%82-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-%d0%b4%d0%bb%d1%8f-%d0%be%d1%82%d0%b4%d1%8b%d1%85%d0%b0-yndx-r33/</url>
+        <price>49113.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-51-300x300.jpg</picture>
+        <name>«МАГНАТ» кресло для отдыха</name>
+        <description>«МАГНАТ» кресло для отдыха. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="121" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%bf%d0%bb%d0%be%d0%bc%d0%b0%d1%82-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-yndx-r32/</url>
+        <price>38709.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-50-300x300.jpg</picture>
+        <name>«ДИПЛОМАТ» кресло</name>
+        <description>«ДИПЛОМАТ» кресло. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="122" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d0%b0%d0%bb%d0%b5%d1%80%d0%bc%d0%be-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-yndx-r31/</url>
+        <price>29988.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-49-300x300.jpg</picture>
+        <name>«ПАЛЕРМО» кресло</name>
+        <description>«ПАЛЕРМО» кресло. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="123" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%be%d1%81%d0%ba%d0%b0%d1%80-%d1%83%d0%b3%d0%bb%d0%be%d0%b2%d0%be%d0%b9-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r30/</url>
+        <price>166770.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-48-300x300.jpg</picture>
+        <name>«ОСКАР» угловой диван-кровать</name>
+        <description>«ОСКАР» угловой диван-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="124" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%be%d0%bc%d0%b8%d0%bd%d0%be-%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d1%81-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%be%d0%b9-yndx-r29/</url>
+        <price>106029.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-47-300x300.jpg</picture>
+        <name>«ДОМИНО» диван-кровать с оттоманкой</name>
+        <description>«ДОМИНО» диван-кровать с оттоманкой. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="125" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%b8%d1%81%d0%bc%d0%b0%d1%80%d0%ba-2%d0%bc-%d1%82%d0%b8%d0%ba-%d1%82%d0%b0%d0%ba-yndx-r28/</url>
+        <price>101786.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-46-300x300.jpg</picture>
+        <name>БИСМАРК 2М (тик-так)</name>
+        <description>БИСМАРК 2М (тик-так). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="126" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d1%80%d0%b0%d0%b9%d1%82%d0%be%d0%bd-3%d0%bc-%d1%82%d0%b8%d0%ba-%d1%82%d0%b0%d0%ba-yndx-r27/</url>
+        <price>103954.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-45-300x300.jpg</picture>
+        <name>БРАЙТОН 3М (тик-так)</name>
+        <description>БРАЙТОН 3М (тик-так). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="127" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%be%d0%bd-%d0%b5%d0%b2%d1%80%d0%be-%d1%82%d0%b8%d0%ba-%d1%82%d0%b0%d0%ba-yndx-r26/</url>
+        <price>78897.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-44-300x300.jpg</picture>
+        <name>ПРЕСТОН ЕВРО (тик-так)</name>
+        <description>ПРЕСТОН ЕВРО (тик-так). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="128" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b0%d0%bb%d0%b0%d0%b1%d0%b0%d0%bc%d0%b0-xl-yndx-r25/</url>
+        <price>63551.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-43-300x300.jpg</picture>
+        <name>Алабама XL</name>
+        <description>Алабама XL. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="129" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b0%d1%80%d0%b8%d0%b7%d0%be%d0%bd%d0%b0-xl-yndx-r24/</url>
+        <price>63551.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-42-300x300.jpg</picture>
+        <name>Аризона XL</name>
+        <description>Аризона XL. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="130" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%be%d0%bd-3%d0%bc-%d1%82%d0%b8%d0%ba-%d1%82%d0%b0%d0%ba-yndx-r23/</url>
+        <price>109242.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-41-300x300.jpg</picture>
+        <name>ПРЕСТОН 3М (тик-так)</name>
+        <description>ПРЕСТОН 3М (тик-так). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="131" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%b5%d0%bd%d1%82%d1%83%d0%ba%d0%ba%d0%b8-xl-yndx-r22/</url>
+        <price>60690.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-40-300x300.jpg</picture>
+        <name>Кентукки XL</name>
+        <description>Кентукки XL. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="132" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b5%d0%bd%d0%b2%d0%b5%d1%80-%d0%b4%d1%83-yndx-r21/</url>
+        <price>136119.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-39-300x300.jpg</picture>
+        <name>ДЕНВЕР ДУ</name>
+        <description>ДЕНВЕР ДУ. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="133" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b5%d0%bd%d0%b2%d0%b5%d1%80-xl-yndx-r20/</url>
+        <price>109242.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-38-300x300.jpg</picture>
+        <name>ДЕНВЕР XL</name>
+        <description>ДЕНВЕР XL. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="134" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bc%d0%be%d0%bd%d1%82%d0%b0%d0%bd%d0%b0-yndx-r19/</url>
+        <price>77423.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-37-300x300.jpg</picture>
+        <name>МОНТАНА</name>
+        <description>МОНТАНА. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="135" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%bc%d0%be%d0%bd%d1%82%d0%b0%d0%bd%d0%b0-%d0%bf%d1%80%d0%b5%d1%81%d1%82%d0%b8%d0%b6-yndx-r18/</url>
+        <price>99272.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-36-300x300.jpg</picture>
+        <name>МОНТАНА ПРЕСТИЖ</name>
+        <description>МОНТАНА ПРЕСТИЖ. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="136" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%bb%d0%b8%d0%bd%d1%82-yndx-r17/</url>
+        <price>67453.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-35-300x300.jpg</picture>
+        <name>КЛИНТ</name>
+        <description>КЛИНТ. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="137" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%ba%d0%b0%d0%bd%d0%b7%d0%b0%d1%81-yndx-r16/</url>
+        <price>63291.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-34-300x300.jpg</picture>
+        <name>КАНЗАС</name>
+        <description>КАНЗАС. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="138" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b1%d0%be%d1%81%d1%82%d0%be%d0%bd-yndx-r15/</url>
+        <price>59823.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-33-300x300.jpg</picture>
+        <name>БОСТОН</name>
+        <description>БОСТОН. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="139" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d0%b0%d0%bd-%d1%80%d0%b5%d0%bc%d0%be%d0%b2%d1%8b%d0%b4%d0%b2%d0%b8%d0%b6%d0%bd%d0%be%d0%b9-%d0%bf%d0%be%d0%b2%d0%be%d1%80%d0%be%d1%82%d0%bd%d1%8b%d0%b9-yndx-r14/</url>
+        <price>53668.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-32-300x300.jpg</picture>
+        <name>САН-РЕМО(выдвижной поворотный)</name>
+        <description>САН-РЕМО(выдвижной поворотный). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="140" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b2%d0%b0%d1%80%d0%b0%d0%b4%d0%b5%d1%80%d0%be-%d0%ba%d0%bd%d0%b8%d0%b6%d0%ba%d0%b0-yndx-r13/</url>
+        <price>34594.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-31-300x300.jpg</picture>
+        <name>ВАРАДЕРО (книжка)</name>
+        <description>ВАРАДЕРО (книжка). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="141" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%81%d0%be%d1%84%d0%b8%d1%8f-yndx-r12/</url>
+        <price>36241.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-30-300x300.jpg</picture>
+        <name>СОФИЯ</name>
+        <description>СОФИЯ. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="142" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b6%d0%b5%d0%bd%d0%b5%d0%b2%d0%b0-yndx-r11/</url>
+        <price>40750.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-29-300x300.jpg</picture>
+        <name>ЖЕНЕВА</name>
+        <description>ЖЕНЕВА. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="143" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%87%d0%b5%d0%bb%d1%81%d0%b8-%d0%b0%d0%ba%d0%ba%d0%be%d1%80%d0%b4%d0%b5%d0%be%d0%bd-1360x950x950-yndx-r10/</url>
+        <price>35894.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-28-300x300.jpg</picture>
+        <name>ЧЕЛСИ (аккордеон) 1360x950x950</name>
+        <description>ЧЕЛСИ (аккордеон) 1360x950x950. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="144" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%87%d0%b5%d0%bb%d1%81%d0%b8-%d0%b0%d0%ba%d0%ba%d0%be%d1%80%d0%b4%d0%b5%d0%be%d0%bd-1560x950x950-yndx-r9/</url>
+        <price>39015.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-27-300x300.jpg</picture>
+        <name>ЧЕЛСИ (аккордеон) 1560x950x950</name>
+        <description>ЧЕЛСИ (аккордеон) 1560x950x950. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="145" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%87%d0%b5%d0%bb%d1%81%d0%b8-%d0%b0%d0%ba%d0%ba%d0%be%d1%80%d0%b4%d0%b5%d0%be%d0%bd-1760x950x950-yndx-r8/</url>
+        <price>44217.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-26-300x300.jpg</picture>
+        <name>ЧЕЛСИ (аккордеон) 1760x950x950</name>
+        <description>ЧЕЛСИ (аккордеон) 1760x950x950. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="146" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%b4%d1%83%d1%8d%d1%82-%d1%82%d1%80%d0%b0%d0%bd%d1%81%d1%84%d0%be%d1%80%d0%bc%d0%b5%d1%80-1-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%b0-yndx-r/</url>
+        <price>58610.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-25-300x300.jpg</picture>
+        <name>Диван «Дуэт-Трансформер» (1 оттоманка)</name>
+        <description>Диван «Дуэт-Трансформер» (1 оттоманка). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="147" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%b4%d1%83%d1%8d%d1%82-%d1%82%d1%80%d0%b0%d0%bd%d1%81%d1%84%d0%be%d1%80%d0%bc%d0%b5%d1%80-2-%d0%be%d1%82%d1%82%d0%be%d0%bc%d0%b0%d0%bd%d0%ba%d0%b8-yndx-r/</url>
+        <price>79764.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-24-287x300.jpg</picture>
+        <name>Диван «Дуэт Трансформер» (2 оттоманки)</name>
+        <description>Диван «Дуэт Трансформер» (2 оттоманки). Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="148" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d0%b8%d0%b2%d0%b0%d0%bd-%d0%b4%d1%83%d1%8d%d1%82-%d1%81%d1%82%d0%b0%d0%bd%d0%b4%d0%b0%d1%80%d1%82-5-yndx-r5/</url>
+        <price>42830.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-23-300x300.jpg</picture>
+        <name>Диван «Дуэт-Стандарт 5»</name>
+        <description>Диван «Дуэт-Стандарт 5». Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="149" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83%d0%b3%d0%bb%d0%b0%d1%81-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r4/</url>
+        <price>33813.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-22-300x300.jpg</picture>
+        <name>ДУГЛАС кресло-кровать</name>
+        <description>ДУГЛАС кресло-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="150" available="true">
+        <url>https://absolute-mebel.ru/product/%d1%87%d0%b5%d0%bb%d1%81%d0%b8-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r3/</url>
+        <price>25924.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-21-300x300.jpg</picture>
+        <name>ЧЕЛСИ кресло-кровать</name>
+        <description>ЧЕЛСИ кресло-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+      <offer id="151" available="true">
+        <url>https://absolute-mebel.ru/product/%d0%b4%d1%83%d0%b1%d0%b0%d0%b9-%d0%ba%d1%80%d0%b5%d1%81%d0%bb%d0%be-%d0%ba%d1%80%d0%be%d0%b2%d0%b0%d1%82%d1%8c-yndx-r2/</url>
+        <price>24200.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://absolute-mebel.ru/wp-content/uploads/2026/05/orig-20-300x300.jpg</picture>
+        <name>ДУБАЙ кресло-кровать</name>
+        <description>ДУБАЙ кресло-кровать. Товар из каталога «Абсолютный интерьер».</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
